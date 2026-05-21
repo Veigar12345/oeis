@@ -1,0 +1,8 @@
+MCTS-4-SR-main[[:space:]](1).zip filter=lfs diff=lfs merge=lfs -text
+oeis-synthesis-main filter=lfs diff=lfs merge=lfs -text
+oeis-synthesis-main.zip filter=lfs diff=lfs merge=lfs -text
+recur-main filter=lfs diff=lfs merge=lfs -text
+recur-main[[:space:]](1).zip filter=lfs diff=lfs merge=lfs -text
+FACT-main filter=lfs diff=lfs merge=lfs -text
+FACT-main[[:space:]](1).zip filter=lfs diff=lfs merge=lfs -text
+MCTS-4-SR-main filter=lfs diff=lfs merge=lfs -text
