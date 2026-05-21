@@ -1,0 +1,14 @@
+timestamp=2026-05-21T13:14:02Z
+root=/workspace/oeis
+src=/workspace/oeis/oeis-synthesis-main/oeis-synthesis-main/src
+[OK] source directory exists
+[OK] command found: bash (/usr/bin/bash)
+[OK] command found: python3 (/root/.pyenv/shims/python3)
+[OK] command found: gcc (/usr/bin/gcc)
+[OK] command found: make (/usr/bin/make)
+[WARN] command missing: poly
+[WARN] HOL binary missing or not executable: /workspace/oeis/oeis-synthesis-main/oeis-synthesis-main/HOL/bin/hol
+[OK] rl.sh exists
+rl_probe_exit_code=127
+[WARN] rl.sh probe failed (exit=127), see /workspace/oeis/sciq4_project/artifacts/env_check/rl_probe.log
+[OK] environment check complete. Report: /workspace/oeis/sciq4_project/artifacts/env_check/report.txt
